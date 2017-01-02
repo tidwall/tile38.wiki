@@ -9,8 +9,6 @@ gem install redic
 
 ## Example
 
-Since tile38 is using the redis commands but not the redis semantics it is advised to use the generic `call` method to send commands to the tile38 server.
-
 ```ruby    
 require 'redic'
 
