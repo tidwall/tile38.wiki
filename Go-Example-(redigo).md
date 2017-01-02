@@ -33,4 +33,4 @@ func main() {
 }
 ```
 
-*Thanks to [Jonatan Reiners](https://github.com/enc)) creating this example code*
+*Thanks to [Jonatan Reiners](https://github.com/enc) creating this example code*
