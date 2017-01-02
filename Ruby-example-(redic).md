@@ -1,7 +1,6 @@
 [redic project page](https://github.com/amakawa/redic)
 
 ## Install
-You can install it using rubygems.
 
 ```
 gem install redic
