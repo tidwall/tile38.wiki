@@ -29,3 +29,5 @@ func main(){
 	log.Println(v1)
 }
 ```
+
+*Thanks to @beyoung adding this example*
