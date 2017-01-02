@@ -30,4 +30,4 @@ func main(){
 }
 ```
 
-*Thanks to [@beyoung](https://github.com/beyoung) creating this example code*
+*Thanks to [@beyoung](https://github.com/beyoung) for creating this example code*
