@@ -1,15 +1,9 @@
 [redis-rb project page](https://github.com/redis/redis-rb)
 
 ## Install
-To install redis-rb, run the following command:
 ```
 gem install redis
 ```
-Or if you are using bundler, add
-```
-gem 'redis', '~>3.2'
-```
-to your `Gemfile`, and run `bundle install`
 
 ## Example
 
