@@ -1,5 +1,3 @@
-## Ruby example for Tile38
-
 [redis-rb project page](https://github.com/redis/redis-rb)
 
 To install redis-rb, run the following command:
