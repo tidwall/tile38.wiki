@@ -1,14 +1,13 @@
 [node_redis project page](https://github.com/NodeRedis/node_redis)
 
 
-##Install
-Install the node_redis library:
+## Install
 
 ```
 npm install redis
 ```
 
-##Example
+## Example
 
 All Tile38 commands should be sent using the `client.send_command(name, args, callback)` function.
 
