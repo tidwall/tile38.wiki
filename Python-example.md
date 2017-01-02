@@ -1,16 +1,14 @@
-## python_redis example for Tile38
-
 [python_redis project page](https://github.com/andymccurdy/redis-py)
 
-All Tile38 commands should be sent using the `client.execute_command(command)` function.
-
-[Install the python_redis library](https://github.com/andymccurdy/redis-py):
+## Install
 
 ```
 pip install redis
 ```
 
-Complete example:
+## Example
+
+All Tile38 commands should be sent using the `client.execute_command(command)` function.
 
 ```python
 import redis
