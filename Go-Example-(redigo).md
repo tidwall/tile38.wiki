@@ -32,3 +32,5 @@ func main() {
 
 }
 ```
+
+*Thanks to Jonatan Reiners ([@enc](https://github.com/enc)) creating this example code*
