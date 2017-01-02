@@ -20,4 +20,4 @@ r.call 'get', 'fleet', 'truck'
 # => '{"type":"Point","coordinates":[-115,33]}'
 ```
 
-*Thanks to [Jonatan Reiners](https://github.com/enc) for creating this example code*
+*Thanks to [Jonatan Reiners](https://github.com/enc) for providing this example code*
