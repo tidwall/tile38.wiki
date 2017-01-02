@@ -1,5 +1,6 @@
 [redis-rb project page](https://github.com/redis/redis-rb)
 
+## Install
 To install redis-rb, run the following command:
 ```
 gem install redis
@@ -10,7 +11,7 @@ gem 'redis', '~>3.2'
 ```
 to your `Gemfile`, and run `bundle install`
 
-Complete example:
+## Example
 
 Since tile38 is using the redis commands but not the redis semantics it is advised to use the generic `call` method to send commands to the tile38 server.
 
