@@ -15,7 +15,7 @@ import (
 	redis "gopkg.in/redis.v5"
  	"log"
 )
-func testTile38(){
+func main(){
 	client := redis.NewClient(&redis.Options{
 		Addr: "127.0.0.1:9851",
 	})
@@ -27,9 +27,5 @@ func testTile38(){
 	client.Process(cmd1)
 	v1, _ := cmd1.Result()
 	log.Println(v1)
-}
-
-func main(){
-  testTile38()
 }
 ```
