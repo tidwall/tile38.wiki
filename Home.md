@@ -8,6 +8,4 @@ Welcome to the Tile38 wiki!
 - Python: [redis-py example](Python-example)
 - Ruby: [redic example](Ruby-example-(redic))
 - Ruby: [redis-rb example](Ruby-example-(redis-rb))
-
-
-
+- Java: [lettuce example](Java-example-(lettuce))
