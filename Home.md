@@ -9,6 +9,3 @@ Welcome to the Tile38 wiki!
 - Ruby: [redic example](Ruby-example-(redic))
 - Ruby: [redis-rb example](Ruby-example-(redis-rb))
 - Java: [lettuce example](Java-example-(lettuce))
-
-
-
