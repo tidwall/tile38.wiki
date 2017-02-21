@@ -4,7 +4,7 @@
 ## Install
 
 ```
-npm install node-tile38
+npm install tile38
 ```
 
 ## Example
