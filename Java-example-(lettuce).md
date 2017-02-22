@@ -17,7 +17,7 @@ import com.lambdaworks.redis.codec.StringCodec;
 import com.lambdaworks.redis.output.StatusOutput;
 import com.lambdaworks.redis.protocol.CommandArgs;
 import com.lambdaworks.redis.protocol.CommandType;
-mport com.lambdaworks.redis.api.sync.RedisCommands;
+import com.lambdaworks.redis.api.sync.RedisCommands;
 
 /**
  * Example for using Tile38 in Java using lettuce version 5.0.1.Beta1
