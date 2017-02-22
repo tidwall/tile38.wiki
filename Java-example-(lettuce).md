@@ -17,11 +17,12 @@ import com.lambdaworks.redis.codec.StringCodec;
 import com.lambdaworks.redis.output.StatusOutput;
 import com.lambdaworks.redis.protocol.CommandArgs;
 import com.lambdaworks.redis.protocol.CommandType;
+mport com.lambdaworks.redis.api.sync.RedisCommands;
 
 /**
  * Example for using Tile38 in Java using lettuce version 5.0.1.Beta1
  */
-public class example {
+public class Example {
 
     public static void main(String[] args) {
         RedisClient client = RedisClient.create("redis://localhost:9851");
