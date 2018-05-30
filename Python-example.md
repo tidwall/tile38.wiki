@@ -15,11 +15,11 @@ import redis
 def test_tile38():
     client = redis.Redis(host='127.0.0.1', port=9851)
     # insert data
-    result = client.execute_command('SET fleet truck POINT 33.32 115.423')
+    result = client.execute_command('SET', 'fleet', 'truck', 'POINT', 33.32, 115.423)
     # print result
     print result
     # get data
-    print client.execute_command('GET fleet truck')
+    print client.execute_command('GET', 'fleet', 'truck')
 
 if __name__ == '__main__':
     test_tile38()
