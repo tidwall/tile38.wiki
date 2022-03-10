@@ -1,31 +1,26 @@
 [lettuce project page](https://github.com/mp911de/lettuce)
 
-## Install
-
-Add the following dependency  
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/biz.paluch.redis/lettuce/badge.svg)](https://maven-badges.herokuapp.com/maven-central/biz.paluch.redis/lettuce)
-
 ## Example
 
 All Tile38 commands should be sent using the `.dispatch(...)` method of either the synchronous, asynchronous or reactive API.
 Please refer to the [official documentation](https://github.com/mp911de/lettuce/wiki/Custom-commands,-outputs-and-command-mechanics) for more information.
 
 ```java
-import com.lambdaworks.redis.RedisClient;
-import com.lambdaworks.redis.api.StatefulRedisConnection;
-import com.lambdaworks.redis.codec.StringCodec;
-import com.lambdaworks.redis.output.StatusOutput;
-import com.lambdaworks.redis.protocol.CommandArgs;
-import com.lambdaworks.redis.protocol.CommandType;
-import com.lambdaworks.redis.api.sync.RedisCommands;
+package example;
 
-/**
- * Example for using Tile38 in Java using lettuce version 5.0.1.Beta1
- */
+import io.lettuce.core.RedisClient;
+import io.lettuce.core.RedisURI;
+import io.lettuce.core.api.StatefulRedisConnection;
+import io.lettuce.core.api.sync.RedisCommands;
+import io.lettuce.core.codec.StringCodec;
+import io.lettuce.core.output.StatusOutput;
+import io.lettuce.core.protocol.CommandArgs;
+import io.lettuce.core.protocol.CommandType;
+
 public class Example {
-
-    public static void main(String[] args) {
-        RedisClient client = RedisClient.create("redis://localhost:9851");
+  public static void main(String[] args) {
+        RedisURI uri = RedisURI.Builder.redis("localhost", 9851).build();
+        RedisClient client = RedisClient.create(uri);
         StatefulRedisConnection<String, String> connection = client.connect();
         RedisCommands<String, String> sync = connection.sync();
 
